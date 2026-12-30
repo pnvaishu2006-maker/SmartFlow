@@ -1,0 +1,23 @@
+
+.env
+venv/
+__pycache__/
+*.pyc
+credentials.json
+token.json
+# Local database
+database/
+
+# Generated reports
+reports/generated_reports/
+
+# Uploaded datasets
+data/uploads/
+
+# Local backup files
+app_backup*.py
+
+# Python cache
+*.py[cod]
+
+data/
