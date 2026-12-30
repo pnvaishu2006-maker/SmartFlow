@@ -1,0 +1,4 @@
+Employee,Present,Total,Attendance
+Anu,20,30,66.67
+Bala,10,25,40
+Kavi,23,25,92
